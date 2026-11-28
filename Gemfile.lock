@@ -34,13 +34,13 @@ GEM
       securerandom (>= 0.3)
       tzinfo (~> 2.0, >= 2.0.5)
       uri (>= 0.13.1)
-    activesupport-logger (3.0.2)
+    activesupport-logger (3.0.1)
       activesupport (>= 5.2)
       backports (~> 3.25, >= 3.25.0)
       logger (~> 1.6, >= 1.6.1)
       mutex_m (~> 0.1)
       stringio (>= 0.0.2)
-      version_gem (~> 1.1, >= 1.1.17)
+      version_gem (~> 1.1, >= 1.1.15)
     addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
     anonymous_loader (0.1.5)
@@ -709,7 +709,7 @@ DEPENDENCIES
 CHECKSUMS
   activesupport (8.1.4.1) sha256=16ac4f341ca65c85a1fcdb8ac73f68891aae9e3c4a6f9c3a27daed8b00017ed7
   activesupport-broadcast_logger (3.0.1)
-  activesupport-logger (3.0.2) sha256=fafe7683987411fd1a84eb1d066d80d9735d17add128b8f341bde66c281dd78a
+  activesupport-logger (3.0.1) sha256=80fef0706c97d23c9ac1dc3da446dfe623684a60ca5a9459603f936889efa1a9
   addressable (2.10.0) sha256=5e13b9c001adf01dd65ad6e0d2a91d2bc07885c0ff2b83f48cbcd95e08d9de62
   anonymous_loader (0.1.5) sha256=c96a4a1b5f49f320037fae63e931ac15b3823686e4f0ee6f24f75a0ade4227cb
   ansi (1.6.1) sha256=0465a830a375a15f513096d7bbc1ff9fd49e5db94b6c598e5c25e63d1f3e55a9
